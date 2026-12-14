@@ -4,7 +4,7 @@
 lexer, parser, query planner, hash indexes, joins, aggregates and transactional
 statements. Zero dependencies.**
 
-![CI](https://github.com/sharp-boy799/granite/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/festo-asango/granite/actions/workflows/ci.yml/badge.svg)
 ![Java](https://img.shields.io/badge/Java-21-orange?logo=openjdk&logoColor=white)
 ![Dependencies](https://img.shields.io/badge/dependencies-JDK%20only-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-green)
